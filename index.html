@@ -1,0 +1,662 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Amway Atmosphere Sky 國外評測與 YouTube 開箱整理</title>
+  <meta name="description" content="整理國外消費者對 Amway Atmosphere Sky 空氣清淨機的公開評測與 YouTube 開箱心得，彙整正面與負面評價重點。">
+  <style>
+    :root {
+      --bg: #f4f7fb;
+      --surface: rgba(255, 255, 255, 0.88);
+      --surface-strong: #ffffff;
+      --surface-soft: #eef4ff;
+      --ink: #152033;
+      --muted: #627086;
+      --line: rgba(21, 32, 51, 0.10);
+      --primary: #2855d8;
+      --primary-deep: #173897;
+      --green: #0f766e;
+      --green-soft: rgba(15, 118, 110, 0.10);
+      --red: #c2410c;
+      --red-soft: rgba(194, 65, 12, 0.10);
+      --gold: #a16207;
+      --gold-soft: rgba(161, 98, 7, 0.12);
+      --shadow: 0 30px 80px rgba(20, 31, 56, 0.12);
+      --radius-xl: 32px;
+      --radius-lg: 24px;
+      --radius-md: 18px;
+      --max: 1180px;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", -apple-system, BlinkMacSystemFont, sans-serif;
+      color: var(--ink);
+      background:
+        radial-gradient(circle at top left, rgba(40, 85, 216, 0.18), transparent 28%),
+        radial-gradient(circle at 90% 0%, rgba(15, 118, 110, 0.14), transparent 26%),
+        linear-gradient(180deg, #f9fbff 0%, var(--bg) 40%, #eef3fa 100%);
+      line-height: 1.8;
+    }
+
+    a { color: var(--primary); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .shell {
+      width: min(calc(100% - 32px), var(--max));
+      margin: 0 auto;
+    }
+
+    .hero {
+      padding: 42px 0 26px;
+    }
+
+    .hero-card {
+      position: relative;
+      overflow: hidden;
+      border-radius: 36px;
+      padding: 40px;
+      color: #fff;
+      background:
+        linear-gradient(135deg, rgba(13, 36, 90, 0.97), rgba(40, 85, 216, 0.94) 56%, rgba(15, 118, 110, 0.86));
+      box-shadow: 0 34px 90px rgba(23, 56, 151, 0.28);
+    }
+
+    .hero-card::before,
+    .hero-card::after {
+      content: "";
+      position: absolute;
+      border-radius: 999px;
+      pointer-events: none;
+      filter: blur(6px);
+    }
+
+    .hero-card::before {
+      width: 260px;
+      height: 260px;
+      top: -90px;
+      right: -50px;
+      background: radial-gradient(circle, rgba(255,255,255,0.22), transparent 68%);
+    }
+
+    .hero-card::after {
+      width: 220px;
+      height: 220px;
+      left: -80px;
+      bottom: -90px;
+      background: radial-gradient(circle, rgba(255,255,255,0.18), transparent 70%);
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 14px;
+      border-radius: 999px;
+      background: rgba(255,255,255,0.14);
+      border: 1px solid rgba(255,255,255,0.18);
+      font-size: 0.92rem;
+      letter-spacing: 0.04em;
+      backdrop-filter: blur(10px);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.35fr 0.9fr;
+      gap: 28px;
+      margin-top: 18px;
+      align-items: end;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(2.1rem, 4vw, 3.55rem);
+      line-height: 1.14;
+      letter-spacing: -0.03em;
+      text-wrap: balance;
+    }
+
+    .lead {
+      margin: 18px 0 0;
+      max-width: 60ch;
+      color: rgba(255,255,255,0.88);
+      font-size: 1.06rem;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 24px;
+    }
+
+    .hero-actions a {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 48px;
+      padding: 0 18px;
+      border-radius: 999px;
+      font-weight: 700;
+      color: #fff;
+      border: 1px solid rgba(255,255,255,0.20);
+      background: rgba(255,255,255,0.14);
+      backdrop-filter: blur(10px);
+    }
+
+    .hero-actions a.alt {
+      background: rgba(8, 15, 32, 0.22);
+    }
+
+    .hero-notes {
+      display: grid;
+      gap: 14px;
+    }
+
+    .note-card {
+      border-radius: 24px;
+      padding: 22px 22px 20px;
+      border: 1px solid rgba(255,255,255,0.14);
+      background: rgba(255,255,255,0.10);
+      backdrop-filter: blur(12px);
+    }
+
+    .note-label {
+      display: block;
+      margin-bottom: 6px;
+      color: rgba(255,255,255,0.72);
+      font-size: 0.92rem;
+    }
+
+    .note-value {
+      font-size: 1.08rem;
+      font-weight: 700;
+    }
+
+    main {
+      padding-bottom: 52px;
+    }
+
+    .section {
+      margin-top: 24px;
+    }
+
+    .panel {
+      border: 1px solid var(--line);
+      border-radius: var(--radius-xl);
+      padding: 32px;
+      background: var(--surface);
+      backdrop-filter: blur(18px);
+      box-shadow: var(--shadow);
+    }
+
+    .section-head {
+      display: flex;
+      align-items: end;
+      justify-content: space-between;
+      gap: 18px;
+      margin-bottom: 24px;
+    }
+
+    .section-head h2 {
+      margin: 0;
+      font-size: clamp(1.5rem, 2vw, 2rem);
+      line-height: 1.25;
+      letter-spacing: -0.02em;
+    }
+
+    .section-head p {
+      margin: 8px 0 0;
+      color: var(--muted);
+    }
+
+    .chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .chip {
+      display: inline-flex;
+      align-items: center;
+      min-height: 38px;
+      padding: 0 14px;
+      border-radius: 999px;
+      background: var(--surface-soft);
+      color: var(--primary-deep);
+      font-weight: 700;
+      font-size: 0.92rem;
+      border: 1px solid rgba(40, 85, 216, 0.12);
+    }
+
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .stat {
+      border: 1px solid rgba(40, 85, 216, 0.10);
+      border-radius: 24px;
+      padding: 22px;
+      background: linear-gradient(180deg, rgba(255,255,255,0.98), rgba(239,244,255,0.78));
+    }
+
+    .stat strong {
+      display: block;
+      margin-bottom: 8px;
+      font-size: 1.9rem;
+      line-height: 1.05;
+      color: var(--primary-deep);
+    }
+
+    .stat span {
+      display: block;
+      color: var(--muted);
+      font-size: 0.96rem;
+    }
+
+    .split {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px;
+      margin-top: 24px;
+    }
+
+    .group {
+      border-radius: 28px;
+      padding: 24px;
+      border: 1px solid var(--line);
+      background: rgba(255,255,255,0.84);
+    }
+
+    .group.positive { background: linear-gradient(180deg, rgba(245,255,252,0.98), rgba(235,249,245,0.94)); border-color: rgba(15, 118, 110, 0.12); }
+    .group.negative { background: linear-gradient(180deg, rgba(255,250,245,0.98), rgba(254,243,232,0.96)); border-color: rgba(194, 65, 12, 0.12); }
+
+    .group-title {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin: 0 0 18px;
+      font-size: 1.24rem;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 42px;
+      height: 42px;
+      border-radius: 14px;
+      font-weight: 800;
+      font-size: 1.1rem;
+    }
+
+    .positive .badge { background: var(--green-soft); color: var(--green); }
+    .negative .badge { background: var(--red-soft); color: var(--red); }
+
+    .cards {
+      display: grid;
+      gap: 14px;
+    }
+
+    .card {
+      border-radius: 22px;
+      padding: 18px 18px 16px;
+      background: rgba(255,255,255,0.88);
+      border: 1px solid rgba(21, 32, 51, 0.08);
+      box-shadow: 0 16px 30px rgba(21, 32, 51, 0.06);
+    }
+
+    .card h3 {
+      margin: 0 0 8px;
+      font-size: 1.06rem;
+      line-height: 1.45;
+    }
+
+    .card p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 1rem;
+      line-height: 1.9;
+    }
+
+    .summary-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 18px;
+      margin-top: 24px;
+    }
+
+    .summary-box,
+    .fit-box,
+    .source-box {
+      border-radius: 26px;
+      padding: 24px;
+      border: 1px solid var(--line);
+      background: rgba(255,255,255,0.84);
+    }
+
+    .summary-box h3,
+    .fit-box h3,
+    .source-box h3 {
+      margin: 0 0 14px;
+      font-size: 1.15rem;
+    }
+
+    .summary-box p,
+    .fit-box p,
+    .source-box p,
+    .fit-box li,
+    .source-box li,
+    .summary-box li {
+      color: var(--muted);
+      font-size: 1rem;
+      line-height: 1.9;
+    }
+
+    .summary-box ol,
+    .fit-box ol,
+    .source-box ol,
+    .source-box ul {
+      margin: 0;
+      padding-left: 1.25rem;
+    }
+
+    .source-box li + li,
+    .fit-box li + li,
+    .summary-box li + li {
+      margin-top: 10px;
+    }
+
+    .callout {
+      margin-top: 18px;
+      padding: 16px 18px;
+      border-radius: 20px;
+      background: linear-gradient(180deg, rgba(255,250,230,0.95), rgba(255,246,209,0.95));
+      border: 1px solid rgba(161, 98, 7, 0.15);
+      color: #7a4e00;
+    }
+
+    footer {
+      padding: 0 0 40px;
+    }
+
+    .footer-card {
+      border-radius: 24px;
+      padding: 18px 22px;
+      background: rgba(255,255,255,0.7);
+      border: 1px solid var(--line);
+      color: var(--muted);
+      text-align: center;
+      font-size: 0.95rem;
+    }
+
+    @media (max-width: 980px) {
+      .hero-grid,
+      .summary-grid,
+      .split {
+        grid-template-columns: 1fr;
+      }
+
+      .stats {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 720px) {
+      .hero-card,
+      .panel {
+        padding: 24px;
+      }
+
+      .stats {
+        grid-template-columns: 1fr;
+      }
+
+      .section-head {
+        flex-direction: column;
+        align-items: start;
+      }
+
+      h1 {
+        font-size: 2rem;
+      }
+
+      .lead,
+      .card p,
+      .summary-box p,
+      .fit-box li,
+      .source-box li,
+      .section-head p,
+      .stat span {
+        font-size: 1rem;
+      }
+    }
+
+    @media print {
+      body {
+        background: #fff;
+      }
+
+      .hero, .section, footer {
+        break-inside: avoid;
+      }
+
+      .panel, .hero-card, .group, .card, .summary-box, .fit-box, .source-box, .footer-card {
+        box-shadow: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="shell">
+      <div class="hero-card">
+        <span class="eyebrow">國外口碑整理報告</span>
+        <div class="hero-grid">
+          <div>
+            <h1>Amway Atmosphere Sky 國外評測與 YouTube 開箱整理</h1>
+            <p class="lead">本報告整理公開可取得的國外消費者心得、YouTube 開箱與使用回饋，歸納正面與負面評價各 5 點，協助快速判斷這台空氣清淨機是否符合購買需求。</p>
+            <div class="hero-actions">
+              <a href="#pros-cons">直接看正負評重點</a>
+              <a class="alt" href="#sources">查看來源整理</a>
+            </div>
+          </div>
+          <div class="hero-notes">
+            <div class="note-card">
+              <span class="note-label">研究重點</span>
+              <span class="note-value">正面 5 點 / 負面 5 點</span>
+            </div>
+            <div class="note-card">
+              <span class="note-label">資料類型</span>
+              <span class="note-value">國外 YouTube 使用者內容為主</span>
+            </div>
+            <div class="note-card">
+              <span class="note-label">判讀提醒</span>
+              <span class="note-value">屬公開口碑整理，非標準實驗室評測</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="shell">
+      <section class="section">
+        <div class="panel">
+          <div class="section-head">
+            <div>
+              <h2>研究目的與閱讀方式</h2>
+              <p>先看整體口碑輪廓，再往下分別閱讀正面、負面與適合族群。</p>
+            </div>
+            <div class="chips">
+              <span class="chip">國外評測</span>
+              <span class="chip">YouTube 開箱</span>
+              <span class="chip">購買評估</span>
+            </div>
+          </div>
+          <div class="stats">
+            <div class="stat">
+              <strong>5</strong>
+              <span>正面評價重點</span>
+            </div>
+            <div class="stat">
+              <strong>5</strong>
+              <span>負面評價重點</span>
+            </div>
+            <div class="stat">
+              <strong>4</strong>
+              <span>主要影音來源</span>
+            </div>
+            <div class="stat">
+              <strong>1</strong>
+              <span>第三方性能補充文章</span>
+            </div>
+          </div>
+          <div class="callout">
+            公開網路上可直接搜尋到的國外消費者文字長文評測較少，因此本報告以國外 YouTube 使用者內容為主，並以第三方實測文章補充性能面觀察。
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="pros-cons">
+        <div class="panel">
+          <div class="section-head">
+            <div>
+              <h2>正面與負面評價重點</h2>
+              <p>把公開回饋濃縮成最常被提到的優點與疑慮，方便快速比較。</p>
+            </div>
+          </div>
+          <div class="split">
+            <article class="group positive">
+              <h3 class="group-title"><span class="badge">＋</span>正面評價 5 點</h3>
+              <div class="cards">
+                <div class="card">
+                  <h3>1. 濾網規格完整，三層過濾讓人有安全感</h3>
+                  <p>多個來源都提到它採前置濾網、HEPA、活性碳三層設計。使用者也能從前置濾網積塵狀況直觀看到過濾成果，第三方文章則補充濾網用料扎實。</p>
+                </div>
+                <div class="card">
+                  <h3>2. 自動模式與感測反應靈敏</h3>
+                  <p>使用者回饋指出，機器會依室內灰塵或煙霧狀況自動升速，環境恢復後再降回低速，展現出主動調節能力。</p>
+                </div>
+                <div class="card">
+                  <h3>3. 睡眠模式安靜，適合夜間使用</h3>
+                  <p>睡眠模式常被提到燈光會關閉、運轉聲柔和，適合睡覺時開啟。第三方實測也指出低速段位日常存在感低。</p>
+                </div>
+                <div class="card">
+                  <h3>4. App 與濾網狀態提醒增加便利性</h3>
+                  <p>可透過 App 查看前置濾網、HEPA 與活性碳濾網狀態百分比，讓保養與更換時機更直觀，不用完全靠感覺判斷。</p>
+                </div>
+                <div class="card">
+                  <h3>5. 大風量與清潔效率受到肯定</h3>
+                  <p>第三方文章提到高 CADR 與較大的適用坪數，使用者也認為 Turbo 模式在快速處理久未使用空間時有效率。</p>
+                </div>
+              </div>
+            </article>
+
+            <article class="group negative">
+              <h3 class="group-title"><span class="badge">－</span>負面評價 5 點</h3>
+              <div class="cards">
+                <div class="card">
+                  <h3>1. 價格偏高，是最常被提到的門檻</h3>
+                  <p>使用者在分享時常會先解釋「雖然貴但值得」，這也反映價格本身就是最容易讓潛在買家猶豫的點。</p>
+                </div>
+                <div class="card">
+                  <h3>2. 機體偏大、偏重，不算輕巧型產品</h3>
+                  <p>尺寸與重量顯示它更像固定擺放的大坪數主機，不是方便頻繁搬動的小型機種，小空間使用者可能會在意。</p>
+                </div>
+                <div class="card">
+                  <h3>3. 高速運轉時噪音仍明顯</h3>
+                  <p>雖然低速與睡眠模式表現不錯，但在需要快速淨化時，全速運轉的聲音仍會比較有存在感。</p>
+                </div>
+                <div class="card">
+                  <h3>4. 感測器太靈敏時，可能讓人覺得有點干擾</h3>
+                  <p>第三方文章提到它有時反應甚至比其他偵測器更早，對重視空氣品質的人是優點，但也可能帶來頻繁升速的體感。</p>
+                </div>
+                <div class="card">
+                  <h3>5. 獨立第三方口碑與長期文字評測偏少</h3>
+                  <p>搜尋結果中官方或經銷相關內容占比高，真正大量、獨立、國外消費者的文字評測不多，資訊透明度略受限制。</p>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="panel">
+          <div class="section-head">
+            <div>
+              <h2>綜合判斷與適合族群</h2>
+              <p>如果你是以實際購買角度來看，可以先抓這一段結論。</p>
+            </div>
+          </div>
+          <div class="summary-grid">
+            <div class="summary-box">
+              <h3>綜合判斷</h3>
+              <p>Atmosphere Sky 的整體口碑偏向高階、重性能、重濾網規格與自動偵測能力。正面評價主要集中在濾網結構、自動模式、睡眠靜音、App 管理與大風量效率；負面評價則集中在售價高、機身偏大、高速噪音、感測器可能過於敏感，以及獨立第三方長期口碑較少。</p>
+              <div class="callout">如果你的優先條件是大坪數、濾網規格與高階定位，這台方向偏正面；如果你更重視高 CP 值、體積輕巧與大量獨立評價，建議再和 Coway、Dyson、Blueair 做橫向比較。</div>
+            </div>
+            <div class="fit-box">
+              <h3>適合購買的人</h3>
+              <ol>
+                <li>家中空間較大，需要高風量機型</li>
+                <li>對濾網層級與過敏原處理特別在意</li>
+                <li>希望有 App 管理與濾網狀態提醒</li>
+                <li>願意接受較高售價換取高階規格</li>
+              </ol>
+              <h3 style="margin-top:20px;">可能不適合的人</h3>
+              <ol>
+                <li>預算有限</li>
+                <li>想買輕巧、可常搬動的機型</li>
+                <li>對高速運轉噪音敏感</li>
+                <li>希望看到大量獨立國外文字評測再決定</li>
+              </ol>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="sources">
+        <div class="panel">
+          <div class="section-head">
+            <div>
+              <h2>主要參考來源</h2>
+              <p>以下列出本次整理時主要參考的公開影音與文章來源。</p>
+            </div>
+          </div>
+          <div class="summary-grid">
+            <div class="source-box">
+              <h3>YouTube 影片</h3>
+              <ol>
+                <li><strong>Aqilah &amp; Fakrul</strong><br>UNBOXING &amp; INSTALLATION OF OUR Atmosphere Sky from Amway<br>重點：開箱與安裝流程，描述步驟簡單易懂。</li>
+                <li><strong>Dr Cheong TV</strong><br>Atmosphere Sky Air Filter Feedback After 3 Months Usage. You Should Look Into It #Amway<br>重點：使用 3 個月後的實際回饋，提到濾網積塵、App、睡眠模式、自動模式、Turbo 模式與價格。</li>
+                <li><strong>OOTB Out Of The Box</strong><br>Atmosphere Sky (right) vs Coway demo<br>重點：以短片形式做對比展示，影片描述直接稱其為 Malaysia best air purifier。</li>
+                <li><strong>Amway Singapore</strong><br>Have you ever wondered how important Air Quality is? | Atmosphere Sky<br>重點：產品展示，提到可管理家中空氣品質。</li>
+              </ol>
+            </div>
+            <div class="source-box">
+              <h3>文章與備註</h3>
+              <ol>
+                <li><strong>電小二</strong><br>空氣清淨機開箱實測PART55：Amway Atmosphere Sky<br>重點：第三方實測，包含 CADR、耗電、音量、風速、濾網結構與感測器表現。</li>
+              </ol>
+              <div class="callout">註：這篇並非國外消費者文章，但因為具備較完整的實測觀察，所以作為性能面補充參考。</div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <div class="shell">
+      <div class="footer-card">Amway Atmosphere Sky 國外評測與 YouTube 開箱整理｜此頁面為公開網路資料整理，不代表實驗室標準化認證結果。</div>
+    </div>
+  </footer>
+</body>
+</html>
